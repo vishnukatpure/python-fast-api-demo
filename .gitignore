@@ -1,0 +1,71 @@
+# Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+__pycache__/
+*.pyc
+
+# Virtual environments
+
+fast-api-env/
+venv/
+env/
+.venv/
+
+# Environment variables
+
+.env
+
+# Database files
+
+*.db
+*.sqlite3
+
+# Logs
+
+*.log
+
+# Distribution / packaging
+
+build/
+dist/
+*.egg-info/
+
+# IDE files
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Pytest
+
+.pytest_cache/
+
+# Mypy
+
+.mypy_cache/
+
+# Coverage
+
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Temporary files
+
+*.swp
+*.swo
+*~
+
+# Uvicorn reload files
+
+*.reload
